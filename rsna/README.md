@@ -6,8 +6,6 @@
 
 ## 一、Kaggle 线上提交成绩与迭代总览
 
-![Kaggle Submissions](assets/kaggle_submissions.jpg)
-
 | 迭代阶段 | 提交名称 / 对应 Notebook | 状态 | Private LB | Public LB | 推理耗时 (UTC 执行时间) | 迭代说明 |
 | :--- | :--- | :--- | :---: | :---: | :---: | :--- |
 | **v0** | `RSNA-IAD \| Ensemble - 01`<br>(`rsna-iad-ensemble.ipynb`) | Succeeded | `0.69191` | `0.70624` | 235.51 s<br>(2025-10-13 06:48) | 初始 T4 GPU 集成框架，调用 `getre_r01.py` |
